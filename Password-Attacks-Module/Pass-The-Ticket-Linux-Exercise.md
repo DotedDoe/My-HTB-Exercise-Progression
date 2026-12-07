@@ -65,7 +65,7 @@ I want to extract the hashes. Even though the machine provides the tool, I wante
 	SERVICE PRINCIPAL : carlos/
 	NTLM HASH : a738f92b3c08b424ec2d99589a9cce60
  
-Passing this NTLM hash to crackstation.net, it reveals the plaintext password to be Password5, so I SSH to the user and read the flag.
+Passing this NTLM hash to crackstation.net, it reveals the plaintext password to be Password5, so I swap to the user and read the flag.
  
 ```diff
 + david@inlanefreight.htb@linux01:~$ su carlos@inlanefreight.htb
