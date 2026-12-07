@@ -157,7 +157,7 @@ Now I check /tmp for the available ccaches.
  
 	-rw-------  1 julio@inlanefreight.htb            domain users@inlanefreight.htb  1414 Dec  7 06:55 krb5cc_647401106_UqH2s0
  
-With this, I just copy and import the ccache.
+With this, I just copy and export the ccache.
  
 ```diff
 + root@linux01:~# cp /tmp/krb5cc_647401106_UqH2s0 .
