@@ -113,11 +113,12 @@ Passing this to crackstation reveals the password to be Password4, so I su to th
  
 ```diff
 + carlos@inlanefreight.htb@linux01:~/.scripts$ su - svc_workstations@inlanefreight.htb
+svc_workstations@inlanefreight.htb@linux01:~$ cat flag.txt
 ```
  
-	svc_workstations@inlanefreight.htb@linux01:~$
+	Mor3_4cce$$_m0r3_Pr1v$
  
-&#x1F6A9; found **svc_workstations:Password4**.
+&#x1F6A9; found **Mor3_4cce$$_m0r3_Pr1v$**.
  
 ---
  
