@@ -164,7 +164,7 @@ With this, I just copy and export the ccache.
 + root@linux01:~# export KRB5CCNAME=/root/krb5cc_647401106_UqH2s0
 ```
  
-And now I access the domain shared folder in //dc01/julio.
+And now use smb to access the domain shared folder in //dc01/julio.
  
 ```diff
 + root@linux01:~# smbclient -N //dc01/julio
